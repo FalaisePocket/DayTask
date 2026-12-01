@@ -1,0 +1,53 @@
+.sidebar {
+  width: 240px;
+  background: #1f2937;
+  color: white;
+  transition: width .3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 20px;
+  cursor: pointer;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item {
+  background: none;
+  border: none;
+  color: white;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background .2s;
+}
+
+.menu-item:hover {
+  background: #374151;
+}
+
+.menu-item.active {
+  background: #2563eb;
+}
+
+.icon {
+  width: 24px;
+  text-align: center;
+  font-size: 22px;
+}

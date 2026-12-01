@@ -1,0 +1,182 @@
+.alarm-page {
+    padding: 24px;
+    min-height: 100vh;
+    background: #f4f5f8;
+    position: relative;
+}
+
+.alarm-page h1 {
+    margin-bottom: 24px;
+    color: #222;
+}
+
+.alarm-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.alarm-card {
+    background: white;
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.alarm-card h2 {
+    margin: 0;
+    font-size: 2rem;
+    color: #222;
+}
+
+.alarm-card p {
+    margin: 6px 0;
+    color: #666;
+}
+
+.status {
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.enabled {
+    color: #2e7d32;
+}
+
+.disabled {
+    color: #d32f2f;
+}
+
+/* Switch */
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 58px;
+    height: 32px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #bbb;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    left: 4px;
+    top: 4px;
+    background: white;
+    border-radius: 50%;
+    transition: .3s;
+}
+
+.switch input:checked + .slider {
+    background: #4caf50;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(26px);
+}
+
+/* Floating button */
+
+.fab {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    width: 64px;
+    height: 64px;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 2rem;
+    color: white;
+
+    background: #5c6cff;
+    cursor: pointer;
+
+    box-shadow: 0 8px 20px rgba(92,108,255,.35);
+
+    transition: .2s;
+}
+
+.fab:hover {
+    transform: scale(1.08);
+}
+
+/**second alarm version**/
+
+.alarm-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:6px;
+
+}
+
+.alarm-info h3{
+
+    margin:0;
+
+    font-size:1.1rem;
+
+    color:#333;
+
+    font-weight:600;
+
+}
+
+.repeat-days{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:6px;
+
+    margin-top:4px;
+
+}
+
+.repeat-days span{
+
+    padding:4px 10px;
+
+    border-radius:999px;
+
+    background:#edf2ff;
+
+    color:#5c6cff;
+
+    font-size:.8rem;
+
+    font-weight:600;
+
+}
+
+.alarm-info small{
+
+    margin-top:4px;
+
+    color:#666;
+
+}
